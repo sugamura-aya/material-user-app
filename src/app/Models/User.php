@@ -17,28 +17,22 @@ class User extends Authenticatable
      *
      * @var array<int, string>
      */
+
+     /*usersテーブルの下記カラムを操作可能にする設定*/ 
     protected $fillable = [
         'name',
-        'email',
-        'password',
+        /*リレーションを設定するため、外部キーのarea_idにも許可リストをつける*/
+        'area_id'
     ];
 
-    /**
-     * The attributes that should be hidden for serialization.
-     *
-     * @var array<int, string>
-     */
-    protected $hidden = [
-        'password',
-        'remember_token',
-    ];
 
-    /**
-     * The attributes that should be cast.
-     *
-     * @var array<string, string>
-     */
-    protected $casts = [
-        'email_verified_at' => 'datetime',
-    ];
+    /*areaモデル：Userモデル＝親：子*/
+    /*リレーションを繋げてくれる場所（リレーション先をかく）（子モデル側）*/
+    public function area(){
+
+        /*「$this(userモデル)はareaモデルに属する」*/
+        return $this->belongsTo(Area::class);
+    }
+
 }
+

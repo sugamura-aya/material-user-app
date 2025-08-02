@@ -1,0 +1,47 @@
+.header {
+    background-color: #000;
+}
+
+.header__inner {
+    /* 中央寄せ */
+    margin: 0 auto;
+    padding: 20px 15px;
+    max-width: 1230px;
+
+    display: flex;
+    /*縦方向に同じ高さの中央に揃え*/
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header__logo {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+
+.user-alert--success {
+    padding: 10px 30px;
+    /* borderカラーがあるとは見ても分からなかったが、設置されているらしい */
+    border-color: #badbcc;
+    background-color: #d1e7dd;
+    color: #0f5132;
+}
+
+.user-alert--danger {
+    /* successの場合とpaddingの数値が異なるのは、見せ方としての設定 */
+    padding: 10px 0;
+    border-color: #f5c2c7;
+    background-color: #f8d7da;
+    color: #842029;
+}
+
+/* 「実際のエラーメッセージで複数のエラーが出た時に、箇条書きでエラーを表示することがあるため、そのための準備でCSSが書かれている」とのこと */
+.user-alert--danger ul {
+    /* 親の .user__alert--danger と 余白をぶつけて二重にならないように調整している「リストの余白を消して見た目をすっきりさせる」ための設定 */
+    margin: 0;
+    padding-left: 20px;
+}
+

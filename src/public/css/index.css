@@ -1,0 +1,113 @@
+.user__content {
+    /* 中央揃え */
+    margin: 0 auto;
+    padding: 30px 15px;
+    max-width: 1230px;
+}
+
+.user-table {
+    /* 中央揃え */
+    margin: 30px auto;
+    width: 70%;
+    /* テキストの水平方向への配置を指定する */
+    text-align: left;
+    /*display: flex;*/
+    /*justify-content: space-between;*/
+    border: 1px solid #ddd;
+    background-color: #f9f9f9;
+}
+
+.user-table__inner {
+    /* （テーブルは初期状態だと、中身のサイズで勝手に縮んだり広がったりすることがあるが）親の幅に対して、テーブルの幅を100%使いたいため */
+    width: 100%;
+}
+
+.user-table__row {
+    /* 下側のボーダーを指定 */
+    border-bottom: 1px solid #ddd;
+    /*display: flex;
+    justify-content: space-between;
+    padding: 20px;(テーブルにpadding入れるとバグりやすい)*/
+}
+
+.user-table__header {
+    padding: 12px;
+    width: 20%;
+}
+
+.user-table__header-span {
+    /* テキストの水平方向への配置を指定する */
+    text-align: left;
+    font-weight: bold;
+}
+
+.user-table__cell {
+    /* 子要素を横並びに 
+    display: flex;*/
+    /* 横並びにした子要素を、横方向均等置き 
+    justify-content: space-between;*/
+    /* 中央揃え 
+    margin: 0 auto;（テーブルにmargin不要）*/
+    /* テキストの水平方向への配置を指定する */
+    padding: 12px;
+    text-align: left;
+    font-weight: bold;
+}
+
+
+/*ボタン*/
+.button-group {
+    display: flex;
+    /* 子要素を横並びに */
+    gap: 10px;
+    /* ボタン間のスペース */
+    justify-content: left;
+    /* ボタンを中央寄せにしたい場合 */
+    align-items: center;
+    /* 縦方向中央揃え */ 
+
+    margin-top: 5px;/*← ← 追加してもOK（ちょっと下げたい時）*/
+}
+
+
+
+.user-table__button {
+    width: 50px;
+    padding: 5px;
+    border: none;
+    border-radius: 3px;
+    background: #0000ff;
+    color: #fff;
+    /* リンクやボタンのようなクリック可能な要素に対して、ユーザーに「クリックできる」ことを伝えるために、指差す手のカーソルを表示するために使用 */
+    cursor: pointer;
+
+}
+
+.create-form__button {
+    margin:40px auto ;
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+    
+}
+
+.create-form__button-submit {
+    width: 100%;
+    padding: 10px 20px;/*高さを出す*/
+    border: none;
+    border-radius: 6px;
+    background-color: #007bff;
+    color: #fff;
+    font-weight: 700;
+    font-size: 18px;
+    /* リンクやボタンのようなクリック可能な要素に対して、ユーザーに「クリックできる」ことを伝えるために、指差す手のカーソルを表示するために使用 */
+    cursor: pointer;
+    /*transition: background-color 0.3s ease;ボタンにマウスを合わせた時、背景色がパッと変わるんじゃなくて、スッ…と滑らかに変わるようにする」ための設定*/
+
+}
+
+/*
+.create-form__button-submit:hover {
+    background-color: #0056b3;
+    /* ホバー時の色変化 
+}*/
